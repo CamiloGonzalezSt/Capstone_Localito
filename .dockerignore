@@ -1,0 +1,4 @@
+# El código se toma del contexto remoto "codigo" (LocalitoSaaS).
+# De este repositorio solo se envía la configuración de Nginx.
+*
+!nginx.conf
