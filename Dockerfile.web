@@ -1,16 +1,17 @@
 # ---- Frontend de Localito (React + Vite) servido con Nginx ----
-# Contexto de build: raíz del monorepo
+# El código fuente se obtiene del repositorio LocalitoSaaS mediante el contexto
+# de construcción "codigo"; nginx.conf se toma de este repositorio.
 FROM node:20-alpine AS build
 WORKDIR /app
 
-COPY package.json package-lock.json .npmrc ./
-COPY packages/shared/package.json packages/shared/
-COPY apps/api/package.json apps/api/
-COPY apps/web/package.json apps/web/
-RUN npm ci
+COPY --from=codigo package.json package-lock.json .npmrc ./
+COPY --from=codigo packages/shared/package.json packages/shared/
+COPY --from=codigo apps/api/package.json apps/api/
+COPY --from=codigo apps/web/package.json apps/web/
+RUN npm ci --no-audit --no-fund
 
-COPY packages/shared packages/shared
-COPY apps/web apps/web
+COPY --from=codigo packages/shared packages/shared
+COPY --from=codigo apps/web apps/web
 RUN npm run build -w packages/shared && npm run build -w apps/web
 
 # ---- Nginx ----
