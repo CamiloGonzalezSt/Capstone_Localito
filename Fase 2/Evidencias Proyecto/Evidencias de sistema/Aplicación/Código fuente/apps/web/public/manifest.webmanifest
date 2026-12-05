@@ -1,0 +1,19 @@
+{
+  "name": "Localito",
+  "short_name": "Localito",
+  "description": "Caja inteligente de bolsillo para negocios de barrio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#166534",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "2000x2000",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
+
