@@ -40,7 +40,7 @@ El análisis de innovación y valor agregado está en [Innovación y valor agreg
 
 ## Metodología de trabajo
 
-El equipo trabajó con **Scrum**: una semana de preparación y ocho sprints de dos semanas, con Sprint Planning, Daily Scrum, refinamiento, Sprint Review y Sprint Retrospective en cada iteración. El seguimiento se realizó en Trello, con un tablero por sprint y uno para el Product Backlog. Una historia pasa a «Hecho» solo cuando cumple la [Definition of Done](Fase%202/Evidencias%20Proyecto/Definition%20of%20Done.docx).
+El equipo trabajó con **Scrum**: una semana de preparación y ocho sprints de dos semanas, con Sprint Planning, Daily Scrum, refinamiento, Sprint Review y Sprint Retrospective en cada iteración. El seguimiento se realizó en Trello, con un tablero por sprint y uno para el Product Backlog. Una historia pasa a «Hecho» solo cuando cumple la [Definition of Done](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Definition%20of%20Done.docx).
 
 | Sprint | Período | Historias de usuario | Estado |
 | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ El equipo trabajó con **Scrum**: una semana de preparación y ocho sprints de d
 | Sprint 7 | 9 – 20 nov | HU-27 a 30 · Recepción de mercadería, CSV y dashboard | Cerrado |
 | Sprint 8 | 23 nov – 4 dic | HU-31 a 33 · Reportes e IA visual; cobro de planes, validación integral y versión final | En curso, cierre el 4 dic |
 
-El detalle está en [Metodología Scrum](Fase%202/Evidencias%20Proyecto/Metodologia%20Scrum.docx), [Product Backlog](Fase%202/Evidencias%20Proyecto/Product%20Backlog.docx), [Sprint Backlog](Fase%202/Evidencias%20Proyecto/Sprint%20Backlog.docx) y [Retrospectivas](Fase%202/Evidencias%20Proyecto/Retrospectivas.docx).
+El detalle está en [Metodología Scrum](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Metodologia%20Scrum.docx), [Product Backlog](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Product%20Backlog.docx), [Sprint Backlog](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Sprint%20Backlog.docx) y [Retrospectivas](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Retrospectivas.docx).
 
 ## Arquitectura de la solución
 
@@ -77,7 +77,7 @@ flowchart TD
 - Cada venta lleva una clave de idempotencia, por lo que un reintento o una sincronización offline no la duplica.
 - La IA solo propone; la venta, el stock y las recepciones los confirma una persona.
 
-Diagramas y decisiones de diseño: [Arquitectura](Fase%202/Evidencias%20Proyecto/Arquitectura.docx), [Diagramas UML](Fase%202/Evidencias%20Proyecto/Diagramas%20UML.docx), [Modelo de datos](Fase%202/Evidencias%20Proyecto/Modelo%20de%20datos.docx) y [Requisitos no funcionales](Fase%202/Evidencias%20Proyecto/Requisitos%20no%20funcionales.docx).
+Diagramas y decisiones de diseño: [Arquitectura](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Arquitectura.docx), [Diagramas UML](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Diagramas%20UML.docx), [Modelo de datos](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Modelo%20de%20datos.docx) y [Requisitos no funcionales](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Requisitos%20no%20funcionales.docx).
 
 ## Tecnologías utilizadas
 
@@ -124,7 +124,7 @@ npm run dev:api
 
 En otra terminal, `npm run dev:web` y luego abrir http://localhost:5173. El comando `npm run check` ejecuta la verificación de tipos, las pruebas y la compilación.
 
-El [Manual técnico](Fase%202/Evidencias%20Proyecto/Manual%20Tecnico.docx) y el documento [Docker](Fase%202/Evidencias%20Proyecto/Docker.docx) explican la instalación, las variables de entorno y el despliegue.
+El [Manual técnico](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Manual%20Tecnico.docx) y el documento [Docker](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Docker.docx) explican la instalación, las variables de entorno y el despliegue.
 
 ## Pruebas y resultados
 
@@ -137,7 +137,7 @@ El [Manual técnico](Fase%202/Evidencias%20Proyecto/Manual%20Tecnico.docx) y el 
 | Respaldo y restauración | Estructura idéntica tras restaurar |
 | Uso con comerciantes reales | Pendiente (piloto posterior) |
 
-Los registros de ejecución están en [Evidencias Pruebas](Fase%202/Evidencias%20Proyecto/Evidencias%20Pruebas) (ver su [LEEME](Fase%202/Evidencias%20Proyecto/Evidencias%20Pruebas/LEEME.md)). El [Plan de pruebas](Fase%202/Evidencias%20Proyecto/Plan%20de%20Pruebas.docx) incluye el catálogo de casos y el resumen de pruebas por sprint, y la [Matriz de trazabilidad](Fase%202/Evidencias%20Proyecto/Matriz%20de%20Trazabilidad.docx) relaciona requisitos, historias y pruebas.
+Los registros de ejecución están en [Evidencias Pruebas](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Evidencias%20Pruebas) (ver su [LEEME](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Evidencias%20Pruebas/LEEME.md)). El [Plan de pruebas](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan%20de%20Pruebas.docx) incluye el catálogo de casos y el resumen de pruebas por sprint, y la [Matriz de trazabilidad](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Matriz%20de%20Trazabilidad.docx) relaciona requisitos, historias y pruebas.
 
 ## Estructura del repositorio
 
@@ -149,8 +149,10 @@ Capstone_Localito/
 ├── Fase 2/                     Desarrollo del proyecto APT (50 %)
 │   ├── Evidencias Grupales/    Guías de avance e informe final, sumativa y planilla
 │   ├── Evidencias Individuales/ Diarios de reflexión
-│   └── Evidencias Proyecto/    Artefactos Scrum, diseño, pruebas, manuales y evaluación económica
-│       └── Evidencias Pruebas/ Registros de ejecución de pruebas, carga y restauración
+│   └── Evidencias Proyecto/    Evidencias del proyecto APT
+│       ├── Evidencias de documentación/ Artefactos Scrum, diseño, manuales y evaluación económica
+│       │   └── Evidencias Pruebas/      Registros de ejecución de pruebas, carga y restauración
+│       └── Evidencias de sistema/       Aplicación (código fuente y capturas) y Base de Datos (schema.sql)
 ├── Fase 3/                     Presentación del proyecto APT (30 %)
 │   ├── Evidencias Grupales/    Presentación final, guía, innovación y planilla
 │   └── Evidencias Individuales/ Diarios de reflexión
@@ -166,13 +168,13 @@ Capstone_Localito/
 | Documento | Ubicación |
 | --- | --- |
 | Informe final del proyecto | [2.7 Sumativa Final Fase 2](Fase%202/Evidencias%20Grupales/2.7_APT122_Sumativa%20Final%20Fase2.docx) |
-| Documento de inicio de proyecto | [Documento de inicio](Fase%202/Evidencias%20Proyecto/Documento%20de%20inicio%20de%20proyecto.docx) |
-| Product Vision | [Product Vision](Fase%202/Evidencias%20Proyecto/Product%20Vision.docx) |
-| Especificación de requisitos | [SRS](Fase%202/Evidencias%20Proyecto/SRS%20especificaci%C3%B3n%20de%20requisitos.docx) |
-| Informe académico | [Informe académico](Fase%202/Evidencias%20Proyecto/Informe%20Academico.docx) |
-| Evaluación económica (VAN, TIR, payback) | [Evaluación económica](Fase%202/Evidencias%20Proyecto/Evaluacion_Economica_Localito.docx) y [modelo en Excel](Fase%202/Evidencias%20Proyecto/Modelo_Evaluacion_Economica_Localito.xlsx) |
-| Costo de IA | [Costo de IA en Venta Rápida](Fase%202/Evidencias%20Proyecto/Costo_IA_Venta_Rapida.docx) |
-| Presentación final | [Presentación del proyecto](Fase%203/Evidencias%20Grupales/Presentaci%C3%B3n%20Proyecto.pptx) |
+| Documento de inicio de proyecto | [Documento de inicio](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Documento%20de%20inicio%20de%20proyecto.docx) |
+| Product Vision | [Product Vision](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Product%20Vision.docx) |
+| Especificación de requisitos | [SRS](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/SRS%20especificaci%C3%B3n%20de%20requisitos.docx) |
+| Informe académico | [Informe académico](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Informe%20Academico.docx) |
+| Evaluación económica (VAN, TIR, payback) | [Evaluación económica](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Evaluacion_Economica_Localito.docx) y [modelo en Excel](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Modelo_Evaluacion_Economica_Localito.xlsx) |
+| Costo de IA | [Costo de IA en Venta Rápida](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Costo_IA_Venta_Rapida.docx) |
+| Presentación final | [Presentación final del proyecto](Fase%203/Evidencias%20Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx) |
 
 ## Estado y próximos pasos
 
